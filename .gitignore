@@ -1,0 +1,26 @@
+# Build directories
+build/
+cmake-build/
+temp_build.dSYM/
+
+# Compiled binaries
+*.o
+*.out
+*.exe
+*.dSYM/
+main
+
+# IDE files
+.vscode/
+.DS_Store
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Temporary files
+*.tmp
+*.temp

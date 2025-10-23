@@ -1,0 +1,7 @@
+| Version             | Technique       | Thread-Safe | Memory  | Allows Bursts | Accuracy     | Typical Use       |
+| ------------------- | --------------- | ----------- | ------- | ------------- | ------------ | ----------------- |
+| 1️⃣ Single          | Plain map       | ❌           | Low     | Yes           | High         | Toy example       |
+| 2️⃣ Sharded         | Mutex per shard | ✅           | Medium  | Yes           | High         | Real services     |
+| 3️⃣ Circular Buffer | Sliding window  | ✅           | Bounded | Limited       | Exact window | Web/API           |
+| 4️⃣ Leaky Bucket    | Linear decay    | ✅           | Low     | No            | Smooth       | Network shaping   |
+| 5️⃣ Token Bucket    | Token refill    | ✅           | Low     | Yes           | Smooth       | API rate limiters |
